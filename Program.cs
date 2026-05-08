@@ -179,5 +179,12 @@ class Program
         guru1.Aktivitas();
         guru2.Aktivitas();
 
+        Console.WriteLine("");
+        siswa3.UjianNasional();
+        guru3.MengajarHitung();
+        Console.WriteLine("Nama : " + guru3.nama + "\nUmur : " + guru3.umur + "\nMata Pelajaran : " + guru3.mataPelajaran);
+        Orang orang3 = new SiswaSD("Sam", 10, "4A");
+        orang3.Aktivitas();
+
     }
 }
